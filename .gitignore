@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Data (generated locally)
+data/bronze/*.parquet
+data/silver/*.parquet
+data/gold/*.parquet
+data/*.duckdb
+data/*.duckdb.wal
+data/*.json
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# dbt
+dbt_transform/target/
+dbt_transform/dbt_packages/
+dbt_transform/logs/
+
+# Airflow
+airflow/logs/
+airflow/airflow.db
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

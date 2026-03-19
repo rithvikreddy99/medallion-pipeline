@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: mart_revenue_by_category
+    description: "Daily revenue aggregated by product category"
+    columns:
+      - name: order_date
+        tests:
+          - not_null
+      - name: total_revenue
+        tests:
+          - not_null
+
+  - name: mart_conversion_funnel
+    description: "Daily conversion funnel metrics"
+    columns:
+      - name: event_date
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_product_performance
+    description: "Product-level performance metrics"
+    columns:
+      - name: product_id
+        tests:
+          - unique
+          - not_null
